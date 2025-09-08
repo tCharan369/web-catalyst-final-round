@@ -6,7 +6,7 @@ const router = express.Router();
 
 // Cerebras client (OpenAI-compatible)
 const client = new OpenAI({
-  apiKey: 'csk-jrcrrkve8cmmj8mm24yn2nnp6kkptw23yerfkkcdcww2pyc8',
+  apiKey: process.env.CEREBRAS_API_KEY,
   baseURL: "https://api.cerebras.ai/v1",
 });
 
